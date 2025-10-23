@@ -1,0 +1,29 @@
+<nav class="navbar">
+  <div class="logo">🏥 Healthcare Management</div>
+
+  <!-- Before login -->
+  <ul *ngIf="!isLoggedIn; else loggedIn">
+    <li><a (click)="login()">Login</a></li>
+  </ul>
+
+  <!-- After login -->
+  <ng-template #loggedIn>
+    <!-- Admin sees only Logout -->
+    <ul *ngIf="userRole === 'admin'; else userMenu">
+      <li><a routerLink="/admin/list">Admin</a></li>
+      <li><button (click)="logout()">Logout</button></li>
+    </ul>
+
+    <!-- User sees full menu + Logout -->
+    <ng-template #userMenu>
+      <ul>
+        <li><a routerLink="/dashboard">Dashboard</a></li>
+        <li><a routerLink="/patients">Patients</a></li>
+        <li><a routerLink="/doctors">Doctors</a></li>
+        <li><a routerLink="/medicines">Medicines</a></li>
+        <li><a routerLink="/appointments">Appointments</a></li>
+        <li><button (click)="logout()">Logout</button></li>
+      </ul>
+    </ng-template>
+  </ng-template>
+</nav>

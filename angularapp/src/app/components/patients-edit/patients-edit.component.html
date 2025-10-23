@@ -1,0 +1,34 @@
+<h2>✏️ Edit Patient</h2>
+<form (ngSubmit)="updatePatient()" class="patient-form">
+  <div class="form-group">
+    <label for="name">Name</label>
+    <input [(ngModel)]="patient.name" name="name" id="name" placeholder="Enter patient name" required />
+  </div>
+
+  <div class="form-group">
+    <label for="age">Age</label>
+    <input [(ngModel)]="patient.age" name="age" id="age" type="number" placeholder="Enter age" required />
+  </div>
+
+  <!-- <div class="form-group">
+    <label for="gender">Gender</label>
+    <input [(ngModel)]="patient.gender" name="gender" id="gender" placeholder="Enter gender" required />
+  </div> -->
+
+  <div class="form-group">
+    <label for="gender">Gender</label>
+    <select [(ngModel)]="patient.gender" name="gender" id="gender" class="form-control" required>
+      <option value="" disabled selected>Select gender</option>
+      <option value="Male">Male</option>
+      <option value="Female">Female</option>
+      <option value="Other">Other</option>
+    </select>
+  </div>
+
+  <div class="form-group">
+    <label for="medicalcondition">medical_condition</label>
+    <input [(ngModel)]="patient.medicalcondition" name="medicalcondition" id="medicalcondition" placeholder="Enter medical_condition" required />
+  </div>
+
+  <button type="submit">Update Patient</button>
+</form>

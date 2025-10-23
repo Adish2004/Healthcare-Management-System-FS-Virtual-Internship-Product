@@ -1,0 +1,22 @@
+<div class="medicines-edit">
+  <h3>✏️ Edit Medicine</h3>
+
+  <form (ngSubmit)="updateMedicine()" class="form">
+    <label for="name">Medicine Name</label>
+    <input [(ngModel)]="medicine.name" id="name" name="name" placeholder="Enter medicine name" required />
+
+    <label for="brand">Brand</label>
+    <input [(ngModel)]="medicine.brand" id="brand" name="brand" placeholder="Enter brand" required />
+
+    <label for="quantity">Quantity</label>
+    <input [(ngModel)]="medicine.quantity" id="quantity" name="quantity" type="number" placeholder="Enter quantity" required />
+
+    <label for="price">Price</label>
+    <input [(ngModel)]="medicine.price" id="price" name="price" type="number" placeholder="Enter price" required />
+
+    <div class="buttons">
+      <button type="submit">Update Medicine</button>
+      <button type="button" (click)="cancel()" class="cancel-btn">Cancel</button>
+    </div>
+  </form>
+</div>

@@ -1,0 +1,19 @@
+<div class="medicines-add">
+  <h3>➕ Add Medicine</h3>
+
+  <form (ngSubmit)="addMedicine()" class="form">
+    <label for="name">Medicine Name</label>
+    <input [(ngModel)]="newMedicine.name" id="name" name="name" placeholder="Enter medicine name" required />
+
+    <label for="brand">Brand</label>
+    <input [(ngModel)]="newMedicine.brand" id="brand" name="brand" placeholder="Enter brand" required />
+
+    <label for="quantity">Quantity</label>
+    <input [(ngModel)]="newMedicine.quantity" id="quantity" name="quantity" type="number" placeholder="Enter quantity" required />
+
+    <label for="price">Price</label>
+    <input [(ngModel)]="newMedicine.price" id="price" name="price" type="number" placeholder="Enter price" required />
+
+    <button type="submit">Add Medicine</button>
+  </form>
+</div>

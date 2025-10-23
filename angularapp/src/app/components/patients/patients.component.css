@@ -1,0 +1,87 @@
+.patients {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease;
+}
+
+.patients:hover {
+  transform: scale(1.01);
+}
+
+.patients h2 {
+  text-align: center;
+  font-size: 26px;
+  margin-bottom: 25px;
+  color: #0077b6;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.patients button[routerLink] {
+  background: #0077b6;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 16px;
+  font-size: 15px;
+  cursor: pointer;
+  font-weight: 600;
+  margin-bottom: 15px;
+  transition: background 0.3s ease, transform 0.2s;
+}
+
+.patients button[routerLink]:hover {
+  background: #005f87;
+  transform: scale(1.05);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  font-family: Arial, sans-serif;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 12px 15px;
+  text-align: center;
+  transition: background 0.3s ease;
+}
+
+th {
+  background-color: #0077b6;
+  color: #fff;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+tr:hover {
+  background-color: #e0f0ff;
+}
+
+td button {
+  background: #ff6b6b;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 12px;
+  font-size: 14px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.3s ease, transform 0.2s;
+  margin: 0 3px;
+}
+
+td button:hover {
+  background: #e63946;
+  transform: scale(1.05);
+}

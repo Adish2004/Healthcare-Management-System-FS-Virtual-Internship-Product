@@ -1,0 +1,51 @@
+.medicines {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.form {
+  margin-bottom: 15px;
+}
+
+.form input,
+.form button {
+  margin-right: 10px;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+button {
+  margin: 0 5px;
+  padding: 5px 10px;
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+  background-color: #0077b6;
+  color: white;
+  transition: background 0.3s ease, transform 0.2s;
+}
+
+button:hover {
+  background-color: #005f87;
+  transform: scale(1.05);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+th,
+td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+th {
+  background-color: #0077b6;
+  color: white;
+}

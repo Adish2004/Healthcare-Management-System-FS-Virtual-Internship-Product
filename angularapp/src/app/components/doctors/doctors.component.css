@@ -1,0 +1,116 @@
+.doctors {
+  background: #f9fbfd;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+  font-family: "Segoe UI", sans-serif;
+}
+
+.doctors h2 {
+  font-size: 1.8rem;
+  color: #023e8a;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
+
+/* Add doctor button */
+button[routerLink] {
+  background-color: #0077b6;
+  color: #fff;
+  margin-bottom: 15px;
+}
+
+/* Table styling */
+table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+th, td {
+  padding: 14px 12px;
+  text-align: left;
+  font-size: 0.95rem;
+}
+
+th {
+  background-color: #0077b6;
+  color: #fff;
+  font-weight: 600;
+}
+
+tr:nth-child(even) {
+  background-color: #f1f7fd;
+}
+
+td button {
+  margin-right: 8px;
+  padding: 6px 12px;
+  font-size: 0.85rem;
+  border-radius: 5px;
+}
+
+/* Edit & Delete button colors */
+td button:first-child {
+  background-color: #00b4d8;
+  color: #fff;
+}
+
+td button:last-child {
+  background-color: #d90429;
+  color: #fff;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  table, thead, tbody, th, td, tr {
+    display: block;
+  }
+
+  thead tr {
+    display: none;
+  }
+
+  tr {
+    margin-bottom: 15px;
+    border-bottom: 2px solid #f1f7fd;
+    padding: 10px;
+  }
+
+  td {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+  }
+
+  td::before {
+    content: attr(data-label);
+    font-weight: bold;
+    flex-basis: 50%;
+    color: #023e8a;
+  }
+
+  td button {
+    margin-top: 5px;
+  }
+}

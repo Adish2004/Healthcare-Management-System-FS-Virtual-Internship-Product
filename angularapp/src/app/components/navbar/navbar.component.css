@@ -1,0 +1,87 @@
+/* Navbar container */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(90deg, #0077b6, #0096c7); /* subtle gradient */
+  padding: 10px 20px; /* same as before */
+  color: white;
+  border-radius: 10px; /* slightly rounded corners */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); /* subtle shadow */
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif; /* keep your font */
+}
+
+/* Logo */
+.navbar .logo {
+  font-size: 18px; /* keep your size */
+  font-weight: bold; /* keep your weight */
+  cursor: pointer;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.navbar .logo:hover {
+  transform: scale(1.05);
+  color: #caf0f8;
+}
+
+/* Nav links */
+.navbar ul {
+  display: flex;
+  list-style: none;
+  gap: 15px; /* same as before */
+  margin: 0;
+  padding: 0;
+}
+
+/* Nav items */
+.navbar ul li {
+  display: flex;
+  align-items: center; /* keep your alignment */
+  position: relative;
+}
+
+/* Links and buttons */
+.navbar a, .navbar button {
+  color: white;
+  text-decoration: none;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 15px; /* same as before */
+  padding: 5px 10px;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.navbar a:hover, .navbar button:hover {
+  background: rgba(255, 255, 255, 0.2); /* soft highlight */
+  text-decoration: none; /* remove underline */
+  transform: translateY(-2px); /* slight lift */
+}
+
+/* Active link styling */
+.navbar a.active {
+  border-bottom: 2px solid #caf0f8;
+}
+
+/* Responsive mobile menu */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .navbar ul {
+    flex-direction: column;
+    width: 100%;
+    gap: 10px;
+  }
+
+  .navbar a, .navbar button {
+    width: 100%;
+    text-align: left;
+    padding: 8px 12px;
+  }
+}

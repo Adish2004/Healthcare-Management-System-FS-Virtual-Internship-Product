@@ -1,0 +1,76 @@
+.appointments {
+  background: #f9fbfd;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  font-family: "Segoe UI", sans-serif;
+}
+
+.appointments h2 {
+  font-size: 1.6rem;
+  color: #023e8a;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
+
+button[routerLink] {
+  background-color: #0077b6;
+  color: #fff;
+  margin-bottom: 15px;
+}
+
+table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+th, td {
+  padding: 14px 12px;
+  text-align: left;
+  font-size: 0.95rem;
+}
+
+th {
+  background: #0077b6;
+  color: white;
+  font-weight: 600;
+}
+
+tr:nth-child(even) {
+  background: #f1f7fd;
+}
+
+td button {
+  margin-right: 8px;
+}
+
+td button:first-child {
+  background: #00b4d8;
+  color: #fff;
+}
+
+td button:last-child {
+  background: #d90429;
+  color: #fff;
+}

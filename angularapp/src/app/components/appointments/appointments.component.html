@@ -1,0 +1,33 @@
+<div class="appointments">
+  <h2>📅 Manage Appointments</h2>
+
+  <button routerLink="/appointments/add">➕ Add Appointment</button>
+
+  <table>
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Patient</th>
+        <th>Doctor</th>
+        <th>Date</th>
+        <th>Time</th>
+        <th>Reason</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let a of appointments">
+        <td>{{a.id}}</td>
+        <td>{{a.patientName}}</td>
+        <td>{{a.doctorName}}</td>
+        <td>{{a.date}}</td>
+        <td>{{a.time}}</td>
+        <td>{{a.reason}}</td>
+        <td>
+          <button [routerLink]="['/appointments/edit', a.id]">✏️ Edit</button>
+          <button (click)="deleteAppointment(a.id)">🗑️ Delete</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>

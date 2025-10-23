@@ -1,0 +1,26 @@
+<div class="patients">
+  <h2>👤 Manage Patients</h2>
+
+  <button routerLink="/patients/add">➕ Add Patient</button>
+
+  <table>
+    <thead>
+      <tr>
+        <th>ID</th><th>Name</th><th>Age</th><th>Gender</th><th>medical_condition</th><th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let p of patients">
+        <td>{{p.id}}</td>
+        <td>{{p.name}}</td>
+        <td>{{p.age}}</td>
+        <td>{{p.gender}}</td>
+        <td>{{p.medicalcondition}}</td>
+        <td>
+          <button [routerLink]="['/patients/edit', p.id]">Edit</button>
+          <button (click)="deletePatient(p.id)">Delete</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>

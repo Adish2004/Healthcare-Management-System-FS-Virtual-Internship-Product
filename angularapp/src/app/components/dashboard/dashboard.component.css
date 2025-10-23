@@ -1,0 +1,137 @@
+.dashboard {
+  padding: 20px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+}
+
+h2 {
+  color: #023e8a;
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+p {
+  color: #555;
+  margin-bottom: 30px;
+}
+
+/* Summary cards */
+.summary-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.summary-card {
+  background: linear-gradient(135deg, #0077b6, #00b4d8);
+  color: #fff;
+  padding: 25px 20px;
+  border-radius: 15px;
+  width: 200px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.summary-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+}
+
+.summary-card p {
+  font-size: 1.6rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.summary-card button {
+  background-color: #fff;
+  color: #0077b6;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.2s;
+}
+
+.summary-card button:hover {
+  background-color: #e0f7fa;
+}
+
+.summary-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+
+/* Charts */
+.charts {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 40px;
+}
+
+.chart {
+  flex: 1 1 400px;
+  background: #f0f8ff;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.chart h3 {
+  color: #0077b6;
+  margin-bottom: 15px;
+}
+
+/* Quick navigation */
+.cards {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.card {
+  background: linear-gradient(135deg, #0077b6, #00b4d8);
+  color: white;
+  padding: 20px 25px;
+  border-radius: 12px;
+  cursor: pointer;
+  flex: 1 1 150px;
+  font-size: 16px;
+  transition: transform 0.2s, background 0.2s;
+  text-align: center;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  background: linear-gradient(135deg, #023e8a, #0096c7);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .summary-cards, .charts, .cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .chart {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .summary-card, .card {
+    width: 90%;
+    padding: 15px;
+  }
+
+  .summary-card p {
+    font-size: 1.4rem;
+  }
+}

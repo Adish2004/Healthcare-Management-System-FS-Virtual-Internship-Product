@@ -1,0 +1,59 @@
+<div class="dashboard">
+  <h2>Welcome to Healthcare Management System</h2>
+  <p>Manage healthcare data efficiently and stay organized.</p>
+  
+  <!-- Summary Cards -->
+  <div class="summary-cards">
+    <div class="summary-card">
+      <h3>👤 Patients</h3>
+      <p>{{ totalPatients }}</p>
+      <button routerLink="/patients/add">Add Patient</button>
+    </div>
+    <div class="summary-card">
+      <h3>👨‍⚕️ Doctors</h3>
+      <p>{{ totalDoctors }}</p>
+      <button routerLink="/doctors/add">Add Doctor</button>
+    </div>
+    <div class="summary-card">
+      <h3>📅 Appointments</h3>
+      <p>{{ totalAppointments }}</p>
+      <button routerLink="/appointments/add">Add Appointment</button>
+    </div>
+    <div class="summary-card">
+      <h3>💊 Medicines</h3>
+      <p>{{ totalMedicines }}</p>
+      <button routerLink="/medicines/add">Add Medicine</button>
+    </div>
+  </div>
+  
+  <!-- Quick Navigation -->
+  <h3>Quick Navigation</h3>
+  <div class="cards">
+    <div class="card" routerLink="/patients">👤 Patients</div>
+    <div class="card" routerLink="/doctors">👨‍⚕️ Doctors</div>
+    <div class="card" routerLink="/appointments">📅 Appointments</div>
+    <div class="card" routerLink="/medicines">💊 Medicines</div>
+    <div class="card" routerLink="/reports">📜 Reports</div>
+  </div>
+  <!-- Charts -->
+  <div class="charts">
+    <div class="chart">
+      <h3>Entity Distribution</h3>
+      <canvas baseChart
+      [data]="pieChartData"
+              [type]="pieChartType"
+              [options]="pieChartOptions">
+      </canvas>
+    </div>
+
+    <div class="chart">
+      <h3>Entity Counts</h3>
+      <canvas baseChart
+              [data]="barChartData"
+              [type]="barChartType"
+              [options]="barChartOptions">
+      </canvas>
+    </div>
+  </div>
+</div>
+  

@@ -1,0 +1,25 @@
+<h2>✏️ Edit Doctor</h2>
+<form (ngSubmit)="updateDoctor()">
+
+  <div class="form-group">
+    <label for="name">Name</label>
+    <input [(ngModel)]="doctor.name" name="name" id="name" placeholder="Enter doctor name" required />
+  </div>
+
+  <div class="form-group">
+    <label for="specialization">Specialization</label>
+    <input [(ngModel)]="doctor.specialization" name="specialization" id="specialization" placeholder="Enter specialization" required />
+  </div>
+
+  <div class="form-group">
+    <label for="experience">Experience (Years)</label>
+    <input [(ngModel)]="doctor.experience" name="experience" id="experience" type="number" placeholder="Enter experience in years" required />
+  </div>
+
+  <div class="form-group">
+    <label for="contact">Contact Number</label>
+    <input [(ngModel)]="doctor.contact" name="contact" id="contact" placeholder="Enter contact number" required />
+  </div>
+
+  <button type="submit">Update Doctor</button>
+</form>

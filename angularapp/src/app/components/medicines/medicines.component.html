@@ -1,0 +1,33 @@
+<div class="medicines">
+  <h2>💊 Manage Medicines</h2>
+
+  <!-- Add Medicine Button -->
+  <button routerLink="/medicines/add">➕ Add Medicine</button>
+
+  <!-- Medicine List Table -->
+  <table>
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Brand</th>
+        <th>Quantity</th>
+        <th>Price</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let m of medicines">
+        <td>{{ m.id }}</td>
+        <td>{{ m.name }}</td>
+        <td>{{ m.brand }}</td>
+        <td>{{ m.quantity }}</td>
+        <td>{{ m.price }}</td>
+        <td>
+          <button [routerLink]="['/medicines/edit', m.id]">Edit</button>
+          <button (click)="deleteMedicine(m.id)">Delete</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>
